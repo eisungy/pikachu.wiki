@@ -58,3 +58,4 @@ Compiling ends up with an error.
 /root/gccbuild/./gcc/xgcc -B/root/gccbuild/./gcc/ -xc -nostdinc /dev/null -S -o /dev/null -fself-test=../../gcc-8.2.0/gcc/testsuite/selftests
 /root/gccbuild/./gcc/cc1: error while loading shared libraries: libisl.so.15: cannot open shared object file: No such file or directory
 ```
+sol) Installed `isl` directory is put to `LD_LIBRARY_PATH`
