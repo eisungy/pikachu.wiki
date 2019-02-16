@@ -52,3 +52,9 @@ Below worked. It referred to originally installed gcc configuration by `gcc -v`.
 ```
 [root@pikachu gccbuild]# ../gcc-8.2.0/configure --prefix=/opt/gcc/gcc-8.2.0 --with-mpc=/opt/mpc-1.1.0-gcc4.8.5  --enable-bootstrap --enable-shared --enable-threads=posix --enable-checking=release --with-system-zlib --enable-__cxa_atexit --disable-libunwind-exceptions --enable-gnu-unique-object --enable-linker-build-id --with-linker-hash-style=gnu --enable-languages=c,c++,objc,obj-c++,fortran --enable-plugin --enable-initfini-array --disable-libgcj --with-isl=/opt/isl-0.18-gcc4.8.5 --with-cloog=/builddir/build/BUILD/gcc-4.8.5-20150702/obj-x86_64-redhat-linux/cloog-install --enable-gnu-indirect-function --with-tune=generic --with-arch_32=x86-64 --build=x86_64-redhat-linux --disable-multilib
 ```
+
+Compiling ends up with an error.
+```
+/root/gccbuild/./gcc/xgcc -B/root/gccbuild/./gcc/ -xc -nostdinc /dev/null -S -o /dev/null -fself-test=../../gcc-8.2.0/gcc/testsuite/selftests
+/root/gccbuild/./gcc/cc1: error while loading shared libraries: libisl.so.15: cannot open shared object file: No such file or directory
+```
