@@ -21,6 +21,6 @@ This option was recommended by an error.
 ## make
 Parallel make is feasible. So use `-j` for fast compiling.
 
-#htop-2.2.0
+# htop-2.2.0
 
 This is just a utility advanced from `top` command
