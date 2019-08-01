@@ -24,3 +24,18 @@ Parallel make is feasible. So use `-j` for fast compiling.
 # htop-2.2.0
 
 This is just a utility advanced from `top` command
+
+## PETSC ported by INTEL compilers
+
+PETSC library installs SOWING library which requires `gcc`. Therefore, `gcc` module in addition to `intel` should be loaded. Also, some programs to install automatically requires `cmake`. In our cluster, `cmake` is under `gcc`. Thus, the loaded modules should be as below.
+
+```
+Currently Loaded Modulefiles:
+  1) intel/2019_u4   2) mpich/3.3       3) gcc/8.2.0       4) cmake/3.14.2
+```
+
+Configure for complex version of PETSC is as follows.
+
+>./configure CC=mpicc F90=mpif90 FC=mpif90 CXX=mpicxx --prefix=/opt/petsc-3.10.4-mpich-3.3-intel-2019_u4-complex --with-blaslapack-dir=/opt/intel/2019_u4/mkl --download-chombo=yes --download-metis=yes --download-parmetis=yes --download-superlu=yes --download-superlu_dist=yes --download-triangle=yes --download-hypre=yes --download-hdf5=yes --with-scalar-type=complex --with-cxx-dialect=C++11
+
+
