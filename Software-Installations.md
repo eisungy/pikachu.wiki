@@ -36,6 +36,7 @@ Currently Loaded Modulefiles:
 
 Configure for complex version of PETSC is as follows.
 
->./configure CC=mpicc F90=mpif90 FC=mpif90 CXX=mpicxx --prefix=/opt/petsc-3.10.4-mpich-3.3-intel-2019_u4-complex --with-blaslapack-dir=/opt/intel/2019_u4/mkl --download-chombo=yes --download-metis=yes --download-parmetis=yes --download-superlu=yes --download-superlu_dist=yes --download-triangle=yes --download-hypre=yes --download-hdf5=yes --with-scalar-type=complex --with-cxx-dialect=C++11
+>./configure CC=mpicc F90=mpif90 FC=mpif90 CXX=mpicxx --prefix=/opt/petsc-3.10.4-mpich-3.3-intel-2019_u4-complex --with-blaslapack-dir=/opt/intel/2019_u4/mkl --download-chombo=yes --download-metis=yes --download-parmetis=yes --download-superlu=yes --download-superlu_dist=yes --download-triangle=yes --download-hdf5=yes --with-scalar-type=complex --with-cxx-dialect=C++11
 
+Note that `hypre` installation does not work with complex version of PETSC.
 
