@@ -25,7 +25,7 @@ Parallel make is feasible. So use `-j` for fast compiling.
 
 This is just a utility advanced from `top` command
 
-## PETSC ported by INTEL compilers
+# PETSC ported by INTEL compilers
 
 PETSC library installs SOWING library which requires `gcc`. Therefore, `gcc` module in addition to `intel` should be loaded. Also, some programs to install automatically requires `cmake`. In our cluster, `cmake` is under `gcc`. Thus, the loaded modules should be as below.
 
