@@ -48,5 +48,5 @@ Currently Loaded Modulefiles:
 ```
 
 > make parallel -j MFEM_USE_METIS_5=YES METIS_DIR=$METIS_HOME HYPRE_DIR=$HYPRE_HOME MFEM_USE_PUMI=YES PUMI_DIR=/home/esyoon/openlib/core-gcc-8.2.0-mpich-3.3 
-> make install PREFIX=/home/esyoon/openlib/mfem-4.0-rc2-mpich-3.3-gcc.8.2.0
+> make install PREFIX=/home/esyoon/openlib/mfem-4.0-rc2-mpich-3.3-gcc-8.2.0
 
